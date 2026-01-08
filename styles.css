@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background: radial-gradient(circle, #1f3756 0%, #111539 100%);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-wrapper {
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2rem;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-bottom: 30px;
+}
+
+header h1 span {
+    color: #f1c40f;
+    font-size: 2.5rem;
+}
+
+.score-summary {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.score-item span {
+    color: #f1c40f;
+    font-size: 1.5rem;
+    margin-left: 5px;
+}
+
+.choices-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.choice-btn {
+    background: white;
+    border: 6px solid #cbd1d8;
+    border-radius: 50%;
+    width: 140px;
+    height: 140px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.choice-btn:hover {
+    transform: translateY(-5px);
+    border-color: #f1c40f;
+}
+
+.choice-btn img {
+    width: 60px;
+    height: 60px;
+}
+
+.choice-btn span {
+    color: #333;
+    font-weight: bold;
+    font-size: 0.7rem;
+    margin-top: 5px;
+}
+
+.results-display {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 25px;
+    border-radius: 20px;
+    display: inline-block;
+    min-width: 320px;
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.vs {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #e74c3c;
+    margin: 0 20px;
+}
+
+#outcome {
+    font-size: 2.5rem;
+    margin: 15px 0;
+}
+
+.reset-btn {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reset-btn:hover {
+    background: white;
+    color: #111539;
+}

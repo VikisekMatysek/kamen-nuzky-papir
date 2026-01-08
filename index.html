@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPSLS Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="game-wrapper">
+        <header>
+            <h1>Rock Paper Scissors <br> <span>Lizard Spock</span></h1>
+        </header>
+
+        <div class="score-summary">
+            <div class="score-item">Wins: <span id="wins">0</span></div>
+            <div class="score-item">Losses: <span id="losses">0</span></div>
+            <div class="score-item">Draws: <span id="draws">0</span></div>
+        </div>
+
+        <section class="choices-container">
+            <button class="choice-btn" onclick="play('rock')">
+                <div class="img-placeholder">
+                    <img src="0.png" alt="Rock">
+                </div>
+                <span>Rock</span>
+            </button>
+
+            <button class="choice-btn" onclick="play('paper')">
+                <div class="img-placeholder">
+                    <img src="2.png" alt="Paper">
+                </div>
+                <span>Paper</span>
+            </button>
+
+            <button class="choice-btn" onclick="play('scissors')">
+                <div class="img-placeholder">
+                    <img src="4.png" alt="Scissors">
+                </div>
+                <span>Scissors</span>
+            </button>
+
+            <button class="choice-btn" onclick="play('lizard')">
+                <div class="img-placeholder">
+                    <img src="3.png" alt="Lizard">
+                </div>
+                <span>Lizard</span>
+            </button>
+
+            <button class="choice-btn" onclick="play('spock')">
+                <div class="img-placeholder">
+                    <img src="1.png" alt="Spock">
+                </div>
+                <span>Spock</span>
+            </button>
+        </section>
+
+        <section class="results-display">
+            <div class="score-board">
+                <div class="player-side">
+                    <small>YOU CHOSE</small>
+                    <p id="user-choice">-</p>
+                </div>
+                <div class="vs">VS</div>
+                <div class="pc-side">
+                    <small>PC CHOSE</small>
+                    <p id="computer-choice">-</p>
+                </div>
+            </div>
+            <h2 id="outcome">Pick your weapon!</h2>
+            <button class="reset-btn" onclick="resetGame()">Reset Game</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
